@@ -1,11 +1,12 @@
-# Aster Hills — Website Properti
+# Aster Hills — Website Properti (React + Vite)
 
 Landing page Aster Hills Tipe 30, Tembesi, Batam.
 Harga Rp316 juta, cash bertahap 60x tanpa bunga, tanpa DP, cukup KTP.
 
-## Deploy ke Vercel
-1. Unggah folder ini ke repository GitHub.
-2. Di vercel.com, klik Add New → Project → impor repository tersebut.
-3. Framework Preset: Other. Deploy.
+## Menjalankan lokal
+npm install
+npm run dev
 
-Setiap perubahan di GitHub akan otomatis ter-deploy ulang.
+## Deploy ke Vercel
+Impor repository ini di vercel.com. Vercel otomatis mengenali Vite:
+Build Command `npm run build`, Output Directory `dist`.
